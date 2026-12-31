@@ -1,7 +1,7 @@
 import React from 'react'
 
 export const metadata = {
-  title: "My Website | Home",
+  title: "Home page",
   description: "Welcome to my modern Next.js website.",
   keywords: ["Next.js", "React", "Web Development"],
   authors: [{ name: "Manoj Roy" }],
